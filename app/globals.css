@@ -246,3 +246,18 @@ html.light .portfolio-theme :is(input, textarea, select) {
 }
 html.light .portfolio-theme .bg-cyan-400 { background-color: #22d3ee !important; }
 html.light .portfolio-theme .bg-cyan-400 :is(span,svg) { color: #06121c !important; }
+
+/* Keep project image labels readable in light mode without altering dark mode. */
+html.light .portfolio-theme .featured-project-badge,
+html:not(.dark) .portfolio-theme .featured-project-badge {
+  background-color: rgba(6, 17, 34, .88) !important;
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, .30) !important;
+}
+html.light .portfolio-theme .featured-project-number,
+html:not(.dark) .portfolio-theme .featured-project-number {
+  color: #ffffff !important;
+  background-color: rgba(6, 17, 34, .80);
+  border-radius: .375rem;
+  padding: .15rem .35rem;
+}
