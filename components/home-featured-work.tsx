@@ -71,8 +71,8 @@ export function HomeFeaturedWork() {
                       <div className="absolute -inset-3 rounded-[2rem] border border-dashed border-cyan-400/20"/>
                     </div>
                   }
-                  <span className="absolute left-4 top-4 rounded-full border border-white/20 bg-[#061122]/75 px-3 py-1 font-mono text-xs backdrop-blur">{project.category}</span>
-                  <span className="absolute bottom-3 right-4 font-mono text-xs text-white/90">/{project.number}</span>
+                  <span className="featured-project-badge absolute left-4 top-4 rounded-full border border-white/20 bg-[#061122]/75 px-3 py-1 font-mono text-xs text-white backdrop-blur">{project.category}</span>
+                  <span className="featured-project-number absolute bottom-3 right-4 font-mono text-xs text-white/90">/{project.number}</span>
                 </div>
                 <div className="flex flex-1 flex-col p-6">
                   <h3 className="text-2xl font-bold">{project.title}</h3>
