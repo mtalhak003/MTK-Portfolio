@@ -7,7 +7,7 @@ import { motion } from "framer-motion"
 const featuredProjects = [
   {
     title: "FIRMAVEX",
-    subtitle: "Embedded firmware verification & failure discovery",
+    subtitle: "Independent R&D · Firmware verification & failure discovery",
     description: "A modular verification environment for embedded firmware, combining architecture emulation, debugging, automated testing, and digital hardware simulation into reproducible workflows.",
     stack: ["Python", "QEMU", "GDB", "ARM Cortex-M3", "RISC-V", "Verilog"],
     category: "Firmware Engineering",
@@ -19,8 +19,8 @@ const featuredProjects = [
   },
   {
     title: "LeafPulse",
-    subtitle: "AIoT smart greenhouse",
-    description: "An intelligent greenhouse platform integrating ESP32 sensor nodes, Raspberry Pi edge processing, and automated environmental monitoring and control. Awarded first place at the UET FYP Exhibition 2026.",
+    subtitle: "Ongoing research · AIoT smart greenhouse",
+    description: "An intelligent greenhouse platform integrating ESP32 sensor nodes, Raspberry Pi edge processing, and automated irrigation, ventilation, lighting and shading, with NDVI-based plant-health analysis. Awarded first place at the UET FYP Exhibition 2026.",
     stack: ["ESP32", "Raspberry Pi 4", "Edge AI", "IoT", "Firebase"],
     category: "Embedded IoT & Edge AI",
     icon: Sprout,
@@ -31,9 +31,9 @@ const featuredProjects = [
   },
   {
     title: "ParthAI",
-    subtitle: "Parthenium weed detection",
-    description: "A computer-vision research project using RF-DETR to detect Parthenium weeds in field imagery, developed through research at the SID Lab with a conference-paper submission to ICEAI 2026.",
-    stack: ["Python", "RF-DETR", "Computer Vision", "Object Detection"],
+    subtitle: "Published research · Parthenium weed detection",
+    description: "Published comparative research evaluating YOLO11n and RF-DETR Small for Parthenium weed detection in unconstrained field imagery.",
+    stack: ["Python", "YOLO11n", "RF-DETR", "Computer Vision", "Object Detection"],
     category: "AI & Computer Vision",
     icon: ScanSearch,
     gradient: "from-violet-500/25 via-fuchsia-500/15 to-transparent",
@@ -83,7 +83,7 @@ export function HomeFeaturedWork() {
                   </div>
                   <div className="flex flex-wrap gap-4 text-sm font-semibold">
                     <Link href="/work" className="inline-flex items-center gap-2 text-cyan-300 hover:text-cyan-200">Technical details <ArrowRight className="h-4 w-4"/></Link>
-                    {project.github && <a href={project.github} rel="noopener noreferrer" target="_blank" className="inline-flex items-center gap-2 text-slate-200 hover:text-white"><Github className="h-4 w-4"/> GitHub <ArrowUpRight className="h-4 w-4"/></a>}
+                    {project.title === "ParthAI" && <a href="https://journals.iub.edu.pk/index.php/JCIS/article/view/5054" target="_blank" rel="noopener noreferrer" className="text-cyan-300 hover:underline">Read publication ↗</a>}{project.title === "LeafPulse" && <Link href="/publications" className="text-cyan-300 hover:underline">Ongoing research ↗</Link>}{project.github && <a href={project.github} rel="noopener noreferrer" target="_blank" className="inline-flex items-center gap-2 text-slate-200 hover:text-white"><Github className="h-4 w-4"/> GitHub <ArrowUpRight className="h-4 w-4"/></a>}
                   </div>
                 </div>
               </motion.article>
