@@ -10,7 +10,7 @@ const inter = Inter({ subsets: ["latin"] })
 export const metadata: Metadata = {
   title: "Muhammad Talha Khan | Computer Systems Engineer & Researcher",
   description:
-    "Muhammad Talha Khan — Computer Systems Engineer & Researcher working on embedded systems, AI, IoT, FPGA, computer vision, web development, automation and scientific computing.",
+    "Portfolio of Muhammad Talha Khan, a computer systems engineer and researcher working on embedded systems, AI, IoT, FPGA, computer vision, web development and automation.",
   generator: "v0.dev",
 }
 
