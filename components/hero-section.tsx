@@ -30,7 +30,18 @@ export function HeroSection() {
             <a href="https://calendly.com/mtalhak9753/30min" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-xl bg-cyan-400 px-5 py-3 text-sm font-bold text-slate-950 transition hover:bg-cyan-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300"><CalendarDays className="h-4 w-4" /> Book a Meeting <ArrowUpRight className="h-4 w-4" /></a>
             <Link href="/documents/mtalha-khan-resume.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-xl border border-cyan-300/40 bg-white/5 px-5 py-3 text-sm font-semibold text-slate-100 transition hover:border-cyan-300 hover:bg-white/10"><FileText className="h-4 w-4" /> View Resume</Link>
           </div>
-          <div className="grid max-w-[530px] grid-cols-2 gap-3" aria-label="Research and project statistics">{[{value:"1",label:"Published journal paper"},{value:"1",label:"Ongoing research study"},{value:"35+",label:"Engineering projects"},{value:"1st",label:"FYP Exhibition 2026"}].map(stat => <div key={stat.label} className="research-stat rounded-xl border border-cyan-300/20 bg-[#142841] p-4"><p className="research-stat-value text-3xl font-bold text-cyan-300">{stat.value}</p><p className="research-stat-label mt-1 text-sm font-medium text-slate-200">{stat.label}</p></div>)}</div><p className="mt-4 text-sm text-slate-300">Open to research collaborations and engineering opportunities.</p></motion.div>
+          <div className="relative grid max-w-[530px] grid-cols-2 overflow-hidden rounded-2xl border border-cyan-300/20 bg-gradient-to-br from-[#142841]/95 via-[#102039]/95 to-[#0d192e]/95 p-4 shadow-[0_12px_38px_rgba(0,0,0,.28)] sm:p-5" aria-label="Experience and project statistics">
+            <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-cyan-300/55 to-transparent" aria-hidden="true" />
+            <div className="flex flex-col items-center justify-center gap-1 px-2 text-center sm:px-4">
+              <span className="text-3xl font-extrabold tracking-tight text-cyan-300 sm:text-4xl">1+</span>
+              <span className="text-xs font-medium tracking-wide text-slate-200 sm:text-sm">Year Experience</span>
+            </div>
+            <div className="flex flex-col items-center justify-center gap-1 border-l border-cyan-300/25 px-2 text-center sm:px-4">
+              <span className="text-3xl font-extrabold tracking-tight text-cyan-300 sm:text-4xl">35+</span>
+              <span className="text-xs font-medium tracking-wide text-slate-200 sm:text-sm">Projects Done</span>
+            </div>
+          </div>
+          <p className="mt-4 text-sm text-slate-300">Open to research collaborations and engineering opportunities.</p></motion.div>
 
         <motion.div initial={{ opacity: 0, scale: .96 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: .9, delay: .15 }}
           className="relative mx-auto w-full max-w-[480px] pt-4 lg:pt-0" aria-label="Portrait of Muhammad Talha Khan">
