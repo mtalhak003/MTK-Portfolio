@@ -15,7 +15,6 @@ const featuredProjects = [
     gradient: "from-cyan-500/25 via-blue-500/15 to-transparent",
     github: "https://github.com/mtalhak003/FIRMAVEX",
     picture: null,
-    number: "01",
   },
   {
     title: "LeafPulse",
@@ -27,7 +26,6 @@ const featuredProjects = [
     gradient: "from-emerald-500/25 via-teal-500/15 to-transparent",
     github: null,
     picture: "/images/leafpulse.png",
-    number: "02",
   },
   {
     title: "ParthAI",
@@ -39,7 +37,6 @@ const featuredProjects = [
     gradient: "from-violet-500/25 via-fuchsia-500/15 to-transparent",
     github: null,
     picture: "/images/parth-ai.png",
-    number: "03",
   },
 ]
 
@@ -72,7 +69,6 @@ export function HomeFeaturedWork() {
                     </div>
                   }
                   <span className="featured-project-badge absolute left-4 top-4 rounded-full border border-white/20 bg-[#061122]/75 px-3 py-1 font-mono text-xs text-white backdrop-blur">{project.category}</span>
-                  <span className="featured-project-number absolute bottom-3 right-4 font-mono text-xs text-white/90">/{project.number}</span>
                 </div>
                 <div className="flex flex-1 flex-col p-6">
                   <h3 className="text-2xl font-bold">{project.title}</h3>

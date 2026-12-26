@@ -157,12 +157,12 @@ export function ProjectCatalog() {
             <h3 className="text-2xl font-bold">Featured Engineering Work</h3>
           </div>
           <div className="grid gap-4 md:grid-cols-3">
-            {featuredProjects.map((project, index) => (
+            {featuredProjects.map(project => (
               <a key={project.title} href={"#project-gallery"} onClick={() => { setCategory(project.category); setSearch(project.title); setFeaturedOnly(false); setVisibleCount(8) }}
                 className={`group relative flex min-h-[220px] flex-col justify-between overflow-hidden rounded-2xl bg-gradient-to-br p-6 text-white shadow-lg transition-transform hover:-translate-y-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-500 ${categoryGradient[project.category] || "from-violet-600 to-blue-800"}`}>
                 <div className="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full border border-white/20 bg-[#102139]/10" />
-                <div className="relative z-10 flex items-center justify-between">
-                  <span className="rounded-full bg-[#102139]/20 px-3 py-1 text-xs font-medium">Featured 0{index + 1}</span>
+                <div className="relative z-10 flex items-center justify-end">
+
                   <ArrowUpRight className="h-5 w-5 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
                 </div>
                 <div className="relative z-10">

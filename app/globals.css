@@ -254,10 +254,26 @@ html:not(.dark) .portfolio-theme .featured-project-badge {
   color: #ffffff !important;
   border-color: rgba(255, 255, 255, .30) !important;
 }
-html.light .portfolio-theme .featured-project-number,
-html:not(.dark) .portfolio-theme .featured-project-number {
-  color: #ffffff !important;
-  background-color: rgba(6, 17, 34, .80);
-  border-radius: .375rem;
-  padding: .15rem .35rem;
+
+
+/* Research portfolio: semantic surfaces and badges, with readable contrast in both themes. */
+html:not(.dark) .portfolio-theme .research-stat {
+  background-color: #f0f9ff !important;
+  border-color: #b8d5e5 !important;
+}
+html:not(.dark) .portfolio-theme .research-stat .research-stat-value {
+  color: #075985 !important;
+}
+html:not(.dark) .portfolio-theme .research-stat .research-stat-label {
+  color: #334155 !important;
+}
+html:not(.dark) .portfolio-theme .publication-status {
+  background-color: #dcfce7 !important;
+  color: #166534 !important;
+  border-color: #86cfa0 !important;
+}
+html:not(.dark) .portfolio-theme .publication-tag {
+  background-color: #e8f4fb !important;
+  color: #075985 !important;
+  border-color: #b5d8e9 !important;
 }
