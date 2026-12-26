@@ -16,6 +16,8 @@ const expertise = [
   "IoT & Connected Devices",
   "AI & Computer Vision",
   "Web Development",
+  "Intelligent Automation",
+  "Scientific Computing",
 ]
 
 export function PortfolioFooter() {
@@ -30,14 +32,14 @@ export function PortfolioFooter() {
               </div>
               <div>
                 <p className="text-lg font-bold leading-tight text-slate-100">Muhammad Talha Khan</p>
-                <p className="mt-1 font-mono text-xs text-slate-400">Embedded Systems & Firmware Engineer</p>
+                <p className="mt-1 font-mono text-xs text-slate-400">Computer Systems Engineer & Researcher</p>
               </div>
             </div>
             <p className="max-w-sm text-sm leading-7 text-slate-400">I build reliable embedded systems, firmware, connected hardware, intelligent vision applications, and practical software solutions.</p>
-            <div className="mt-5 flex items-center gap-2">
+            <div className="mt-5 flex flex-wrap items-center gap-2">
               <a href="https://github.com/mtalhak003" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/[.04] text-slate-300 transition hover:border-cyan-300/40 hover:text-cyan-300"><Github className="h-4 w-4" /></a>
               <a href="https://linkedin.com/in/muhammad-talha-khan-730b783aa" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/[.04] text-slate-300 transition hover:border-cyan-300/40 hover:text-cyan-300"><Linkedin className="h-4 w-4" /></a>
-              <a href="mailto:mtalhak9753@gmail.com" aria-label="Email" className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/[.04] text-slate-300 transition hover:border-cyan-300/40 hover:text-cyan-300"><Mail className="h-4 w-4" /></a>
+              <a href="https://scholar.google.com/citations?user=JAImOqcAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" className="text-xs text-cyan-300 hover:underline">Google Scholar</a><a href="https://www.researchgate.net/profile/Muhammad-Talha-Khan-8" target="_blank" rel="noopener noreferrer" className="text-xs text-cyan-300 hover:underline">ResearchGate</a><a href="mailto:mtalhak9753@gmail.com" aria-label="Email" className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/[.04] text-slate-300 transition hover:border-cyan-300/40 hover:text-cyan-300"><Mail className="h-4 w-4" /></a>
             </div>
           </div>
           <div>
