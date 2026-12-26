@@ -55,7 +55,7 @@ export function Navbar() {
           >
             <Link
               href="/"
-              className="text-xl font-bold bg-gradient-to-r from-cyan-300 to-blue-400 bg-clip-text text-transparent"
+              className="text-xl font-bold text-cyan-300"
             >
               Muhammad Talha Khan
             </Link>
@@ -95,7 +95,7 @@ export function Navbar() {
               <Link href="/documents/mtalha-khan-resume.pdf" target="_blank" download>
                 <Button variant="outline" size="sm" className="relative overflow-hidden group border-cyan-300/50 bg-[#12233b] text-cyan-200 hover:bg-[#173654] hover:text-white">
                   <span className="relative z-10">Download Resume</span>
-                  <span className="absolute inset-0 bg-purple-600 opacity-0 group-hover:opacity-10 transition-opacity duration-300"></span>
+                  <span className="absolute inset-0 bg-cyan-600 opacity-0 group-hover:opacity-10 transition-opacity duration-300"></span>
                 </Button>
               </Link>
               <ThemeToggle />

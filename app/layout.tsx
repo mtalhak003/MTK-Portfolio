@@ -8,9 +8,9 @@ import { Toaster } from "@/components/ui/toaster"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Muhammad Talha Khan | Embedded Systems & Firmware Engineer",
+  title: "Muhammad Talha Khan | Computer Systems Engineer & Researcher",
   description:
-    "Muhammad Talha Khan — Embedded Systems & Firmware Engineer working on ARM, RISC-V, ESP32, IoT, firmware verification, edge AI, and software development.",
+    "Portfolio of Muhammad Talha Khan, a computer systems engineer and researcher working on embedded systems, AI, IoT, FPGA, computer vision, web development and automation.",
   generator: "v0.dev",
 }
 

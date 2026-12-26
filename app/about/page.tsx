@@ -13,7 +13,7 @@ export default function AboutPage() {
         <div className="container mx-auto max-w-6xl">
           <p className="mb-3 font-mono text-sm uppercase tracking-[.2em] text-cyan-300">Engineering background</p>
           <h1 className="mb-5 text-4xl font-bold md:text-5xl">Education, Experience & Technical Skills</h1>
-          <p className="max-w-2xl leading-8 text-slate-300">Explore my education and achievements, professional experience, and technical expertise in embedded systems.</p>
+          <p className="max-w-2xl leading-8 text-slate-300">I studied Computer Systems Engineering at UET Peshawar and worked on embedded systems, software and applied AI at the SID Lab.</p>
           <nav aria-label="About page sections" className="mt-7 flex flex-wrap gap-3 text-sm">
             <a className="rounded-full border border-cyan-400/30 px-4 py-2 hover:bg-white/10" href="#education">Education</a>
             <a className="rounded-full border border-cyan-400/30 px-4 py-2 hover:bg-white/10" href="#experience">Experience</a>
@@ -99,16 +99,16 @@ export default function AboutPage() {
           <AnimatedSection>
             <p className="mb-3 text-center font-mono text-xs font-semibold uppercase tracking-[.2em] text-cyan-300">Career timeline</p>
             <h2 className="mb-4 text-center text-3xl font-bold md:text-4xl">Professional Experience & Leadership</h2>
-            <p className="mx-auto mb-14 max-w-2xl text-center text-slate-300">Research, real-world development, technical leadership, and hands-on embedded systems work.</p>
+            <p className="mx-auto mb-14 max-w-2xl text-center text-slate-300">My experience includes research, development, teaching and student engineering projects.</p>
           </AnimatedSection>
           <div className="relative mx-auto max-w-4xl">
             <div className="absolute bottom-8 left-[17px] top-7 w-px bg-gradient-to-b from-cyan-400 via-violet-400 to-transparent md:left-[23px]" aria-hidden="true" />
             {[
-              { role: "Research Assistant", organization: "Secured IoT Devices (SID) Lab", period: "2024 – Present", area: "Embedded AI & Research", details: ["Research on edge AI and computer vision for IoT deployments, including work contributing to conference-level academic research.", "Development and evaluation of detection models for practical sensing applications."] },
-              { role: "STEM Instructor", organization: "Secured IoT Devices (SID) Lab", period: "Dec 2025 – Jan 2026", area: "STEM Education", details: ["Delivered STEM instruction and supported hands-on technical learning activities."] },
-              { role: "Freelance Developer", organization: "Self-Employed", period: "2024 – Present", area: "Software & Automation", details: ["Developed websites and automation workflows for clients, including online-booking integration for dental practice websites.", "Built practical integrations connecting APIs, messaging services, and databases."] },
-              { role: "Embedded Systems Lead", organization: "Google Developer Groups on Campus (GDGoC)", period: "2025 – July 2026", area: "Embedded Leadership", details: ["Led embedded systems initiatives and guided peers working on hardware and IoT projects."] },
-              { role: "Director of Operations", organization: "Computer Society, UET Peshawar", period: "2022 – July 2026", area: "Technical Operations", details: ["Coordinated operations for student society events and technical initiatives."] },
+              { role: "Research Assistant", organization: "Secured IoT Devices (SID) Lab", period: "2024 to Present", area: "Embedded AI & Research", details: ["Research on computer vision and edge AI for agricultural IoT, including a published journal study on weed detection.", "Developed and evaluated object detection models for field imagery."] },
+              { role: "STEM Instructor", organization: "Secured IoT Devices (SID) Lab", period: "Dec 2025 to Jan 2026", area: "STEM Education", details: ["Delivered STEM instruction and supported hands-on technical learning activities."] },
+              { role: "Freelance Developer", organization: "Self-Employed", period: "2024 to Present", area: "Software & Automation", details: ["Developed websites and automation workflows for clients, including online-booking integration for dental practice websites.", "Built practical integrations connecting APIs, messaging services, and databases."] },
+              { role: "Embedded Systems Lead", organization: "Google Developer Groups on Campus (GDGoC)", period: "2025 to July 2026", area: "Embedded Leadership", details: ["Led embedded systems initiatives and guided peers working on hardware and IoT projects."] },
+              { role: "Director of Operations", organization: "Computer Society, UET Peshawar", period: "2022 to July 2026", area: "Technical Operations", details: ["Coordinated operations for student society events and technical initiatives."] },
             ].map((item, index) => (
               <AnimatedSection key={item.role} delay={index * .1}>
                 <div className="relative mb-6 pl-12 md:pl-16">
